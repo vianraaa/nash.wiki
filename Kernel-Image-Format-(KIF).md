@@ -1,5 +1,3 @@
-# Kernel Image Format (KIF)
-
 This text-based image format represents images using RGB pixel data in a text file.
 
 ## Format Specification
